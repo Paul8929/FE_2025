@@ -1,0 +1,1 @@
+document.body.append('JS: Open you mind');
